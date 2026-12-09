@@ -54,7 +54,7 @@ components:
       type: object
       additionalProperties: true
       allOf:
-        - $ref: "https://schema.nfh.global/EnergyCredential/v2.0"
+        - $ref: "https://schema.nfh.global/EnergyCredential/v2.0/attributes.yaml#/components/schemas/EnergyCredential"
       x-tags:
         - energy
         - credential
@@ -140,7 +140,7 @@ components:
           x-jsonld:
             "@id": deg:energyResources
           items:
-            $ref: "https://schema.nfh.global/EnergyResource/v2.0#/components/schemas/EnergyResource"
+            $ref: "https://schema.nfh.global/EnergyResource/v2.0/attributes.yaml#/components/schemas/EnergyResource"
         consumptionProfiles:
           type: array
           minItems: 1

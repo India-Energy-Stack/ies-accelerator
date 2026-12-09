@@ -38,7 +38,7 @@ The common VC envelope is **inherited, not duplicated**:
 | `credentialStatus` (DeDi registry) | |
 | `proof` (Ed25519Signature2020) | |
 
-In `attributes.yaml` this is expressed as `allOf: - $ref: https://schema.nfh.global/EnergyCredential/v2.0`, matching the same pattern used by `ConsumptionProfileCredential`, `GenerationProfileCredential`, and other DEG energy credentials.
+In `attributes.yaml` this is expressed as `allOf: - $ref: https://schema.nfh.global/EnergyCredential/v2.0/attributes.yaml#/components/schemas/EnergyCredential`, matching the same pattern used by `ConsumptionProfileCredential`, `GenerationProfileCredential`, and other DEG energy credentials.
 
 The `@context` of a credential instance must include:
 1. `https://www.w3.org/ns/credentials/v2`
