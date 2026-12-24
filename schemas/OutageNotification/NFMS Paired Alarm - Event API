@@ -1,0 +1,85 @@
+NFMS Paired Alarm - Event API Integration Document
+
+RTDAS/SCADA Pair API Sample for Alarm:
+
+1.	Without Meter serial no.:
+
+Payload-
+{
+"transactionId": "Hpseblbg669_9hnjh",
+"discomCode": "HPSEBL",
+"fdrCode": "S11125103",
+"sourceSystem": "M/s Dongfang Electronics Pvt Ltd.",
+"sourceType": "RTDAS",
+"outageType": "UNPLANNED",
+"outage_eventDateTime": "2026-03-09T23:00:00",
+"outage_eventCode1": "OFF",
+"restore_eventDateTime": "2026-03-10T05:00:00",
+"restore_eventCode1": "ON"
+}
+
+
+Response-
+    "transactionId": "Hpseblbg669_9hnjh",
+    "outage_statusDateTime": "2026-03-09T23:00:00+05:30",
+    "outage_statusCode": "Success",
+    "outage_Message": "Data received successfully and sent to NFMS for processing.",
+    "outage_Detail": "Data consumed successfully through Paired API. ",
+    "restore_statusDateTime": "2026-03-10T05:00:00+05:30",
+    "restore_statusCode": "Success",
+    "restore_Message": "Data received successfully and sent to NFMS for processing.",
+    "restore_Detail": "Data consumed successfully through Paired API. "
+
+2.	With Meter serial no.:
+Payload:
+{
+"transactionId": "TPDDL-KGlEEpzARQ",
+"discomCode": "TPDDL",
+"fdrCode": "21981656",
+"mfmNmbr": "11300765", 
+"sourceSystem": "Genus",
+"sourceType": "RTDAS",
+"outageType": "UNPLANNED",
+"outage_eventDateTime": "2026-03-15T11:15:16",
+"outage_eventCode1": "OFF",
+"restore_eventDateTime": "2026-03-15T11:40:06",
+"restore_eventCode1": "ON"
+}
+Response:
+       "transactionId": "TPDDL-KGlEEpzARQ",
+       "outage_statusDateTime": "2026-03-15T11:15:16+05:30",
+       "outage_statusCode": "Success",
+"outage_Message": "Data received successfully and sent to NFMS for processing.",
+"outage_Detail": "Data consumed successfully through Paired API. ",
+"restore_statusDateTime": "2026-03-15T11:40:06+05:30",
+"restore_statusCode": "Success",
+       "restore_Message": "Data received successfully and sent to NFMS for processing.",
+       "restore_Detail": "Data consumed successfully through Paired API. "
+
+
+
+AMR/AMI Pair API Sample for Alarm:
+Payload:
+{"transactionId": "KPDCL-KGlEEqTx6RhzUzARQSR6F",
+"discomCode": "KPDCL",
+"fdrCode": "JKKPDTIK11U006",
+"mtrNmbr": "12040457",
+"sourceSystem": "Genus",
+"sourceType": "AMR",
+"outageType": "UNPLANNED",
+"outage_eventDateTime": "2026-03-11T11:35:56",
+"outage_eventCode1":"OFF",
+"restore_eventDateTime": "2026-03-12T11:40:56",
+"restore_eventCode1": "ON"
+}
+Response:
+   "transactionId": "KPDCL-KGlEEqTx6RhzUzARQSR6F",
+    "outage_statusDateTime": "2026-03-11T11:35:56",
+    "outage_statusCode": "Success",
+    "outage_Message": "Data received successfully and sent to NFMS for processing.",
+    "outage_Detail": "Data consumed successfully through Paired API. ",
+    "restore_statusDateTime": "2026-03-12T11:40:56",
+    "restore_statusCode": "Success",
+    "restore Message": "Data received successfully and sent to NFMS for processing.",
+    "restore_Detail": "Data consumed successfully through Paired API. "
+} 
