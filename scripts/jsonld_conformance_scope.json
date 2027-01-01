@@ -87,5 +87,9 @@
       "unmapped:outage_notifications.json:breakdownId,coordinates,downType"
     ],
     "reason": "The historical context has unmapped example terms and scoped-context expansion defects outside the v0.6 launch freeze."
+  },
+  "schemas/OutageNotification/v0.2": {
+    "status": "enforced-pass",
+    "reason": "The v0.2 context and all committed examples must pass local JSON-LD coverage and expansion."
   }
 }

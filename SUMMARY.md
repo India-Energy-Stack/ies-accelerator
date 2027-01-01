@@ -35,8 +35,9 @@
   * [v0.6](schemas/MeterDataRequestCredential/v0.6/README.md)
 * [ArrFiling (WIP)](schemas-ies/ArrFiling.md)
   * [v0.5](schemas/ArrFiling/v0.5/README.md)
-* [OutageNotification (WIP)](schemas-ies/OutageNotification.md)
-  * [v0.1](schemas/OutageNotification/v0.1/README.md)
+* [OutageNotification](schemas-ies/OutageNotification.md)
+  * [v0.2](schemas/OutageNotification/v0.2/README.md)
+  * [v0.1 (WIP)](schemas/OutageNotification/v0.1/README.md)
 * [External Schemas](schemas-ies/external.md)
   * [Field reference](schemas/external/README.md)
 

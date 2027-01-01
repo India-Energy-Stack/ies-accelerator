@@ -1,0 +1,12 @@
+{
+  "transactionId": "Hpseblbg669_9hnjh",
+  "discomCode": "HPSEBL",
+  "fdrCode": "S11125103",
+  "sourceSystem": "M/s Dongfang Electronics Pvt Ltd.",
+  "sourceType": "RTDAS",
+  "outageType": "UNPLANNED",
+  "outage_eventDateTime": "2026-03-09T23:00:00",
+  "outage_eventCode1": "OFF",
+  "restore_eventDateTime": "2026-03-10T05:00:00",
+  "restore_eventCode1": "ON"
+}

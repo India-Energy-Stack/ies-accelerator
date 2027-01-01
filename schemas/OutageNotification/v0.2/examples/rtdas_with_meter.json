@@ -1,0 +1,13 @@
+{
+  "transactionId": "TPDDL-KGlEEpzARQ",
+  "discomCode": "TPDDL",
+  "fdrCode": "21981656",
+  "mfmNmbr": "11300765",
+  "sourceSystem": "Genus",
+  "sourceType": "RTDAS",
+  "outageType": "UNPLANNED",
+  "outage_eventDateTime": "2026-03-15T11:15:16",
+  "outage_eventCode1": "OFF",
+  "restore_eventDateTime": "2026-03-15T11:40:06",
+  "restore_eventCode1": "ON"
+}

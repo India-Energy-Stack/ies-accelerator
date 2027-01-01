@@ -28,7 +28,7 @@ Structured, non-credential payloads exchanged over the network or published as f
 <tr><td><strong>MeterData</strong></td><td>v0.6</td><td>A lightweight, high-throughput telemetry payload for exchanging smart-meter readings, events and alarms — cheap to parse and store at Head-End-System scale, without cryptographic wrapping.</td><td><a href="MeterData.md">MeterData.md</a></td></tr>
 <tr><td><strong>MeterDataRequest</strong></td><td>v0.6</td><td>The query, capability and authorisation shapes a party uses to ask for smart-meter telemetry — not the telemetry itself.</td><td><a href="MeterDataRequest.md">MeterDataRequest.md</a></td></tr>
 <tr><td><strong>ArrFiling</strong></td><td>v0.5</td><td>A structured, machine-readable version of the Aggregate Revenue Requirement (ARR) filing a distribution licensee submits to its state electricity regulator.</td><td><a href="ArrFiling.md">ArrFiling.md</a></td></tr>
-<tr><td><strong>OutageNotification</strong></td><td>v0.1</td><td>A machine-readable payload a distribution licensee publishes to describe one planned or unplanned electricity outage — usable both as a public outage-map feed and as a push alert to affected consumers.</td><td><a href="OutageNotification.md">OutageNotification.md</a></td></tr>
+<tr><td><strong>OutageNotification</strong></td><td>v0.2</td><td>A machine-readable payload a distribution licensee publishes to describe one planned or unplanned electricity outage — usable both as a public outage-map feed and as a push alert to affected consumers.</td><td><a href="OutageNotification.md">OutageNotification.md</a></td></tr>
 </tbody></table>
 
 ## External — DEG schemas IES uses
