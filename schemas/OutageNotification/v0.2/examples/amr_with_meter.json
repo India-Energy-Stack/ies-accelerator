@@ -1,0 +1,13 @@
+{
+  "transactionId": "KPDCL-KGlEEqTx6RhzUzARQSR6F",
+  "discomCode": "KPDCL",
+  "fdrCode": "JKKPDTIK11U006",
+  "mtrNmbr": "12040457",
+  "sourceSystem": "Genus",
+  "sourceType": "AMR",
+  "outageType": "UNPLANNED",
+  "outage_eventDateTime": "2026-03-11T11:35:56",
+  "outage_eventCode1": "OFF",
+  "restore_eventDateTime": "2026-03-12T11:40:56",
+  "restore_eventCode1": "ON"
+}

@@ -1,10 +1,12 @@
 # OutageNotification
 
-> ⚠️ **WORK IN PROGRESS — subject to change.** Early draft family (v0.1) for discussion; field names, enums and interpretation are not final. Do not depend on it for production integrations yet.
+> ⚠️ **v0.1 is an early draft and may change.** Do not depend on v0.1 for production integrations yet.
 
 *A machine-readable payload a distribution licensee publishes to describe one planned or unplanned electricity outage — usable both as a public outage-map feed and as a push alert to affected consumers.*
 
-**Status:** Work in progress (current: **v0.1**) · **Issued by** DISCOMs (or their OMS / MDMS / SCADA / RTDAS) · **Consumed by** outage-map feeds, subscribed consumers, mass-alerting networks, reliability reporting
+**Status:** **v0.2** published (NFMS paired alarm) · **v0.1** draft (public outage notice) · **Issued by** DISCOMs (or their OMS / MDMS / SCADA / RTDAS) · **Consumed by** outage-map feeds, subscribed consumers, mass-alerting networks, reliability reporting
+
+> **Two records in this family.** v0.1 is the outage notice a DISCOM publishes to consumers and outage maps; the sections below describe it. [v0.2](v0.2/README.md) is the NFMS Paired Alarm/Event payload: one completed feeder outage a DISCOM sends to NFMS. v0.2 does not replace v0.1.
 
 ## What it records
 
@@ -43,4 +45,5 @@ Downstream of a two-layer pipeline: a thin **detection/ingest** layer (an AMISP-
 
 | Version | Status | Notes |
 |---------|--------|-------|
+| [v0.2](v0.2/README.md) | **Published** | NFMS Paired Alarm/Event payload: outage and restoration in one record, DISCOM to NFMS. A different record from v0.1, not a replacement |
 | [v0.1](v0.1/README.md) | **Draft (WIP)** | Initial model: OutageNotification + sub-models; provenance links to MeterData AlarmProfile |

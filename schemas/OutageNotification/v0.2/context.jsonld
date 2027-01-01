@@ -1,0 +1,114 @@
+{
+    "@context": {
+        "@version": 1.1,
+        "@protected": true,
+        "id": "@id",
+        "type": "@type",
+        "schema": "https://schema.org/",
+        "xsd": "http://www.w3.org/2001/XMLSchema#",
+        "deg": "https://schema.nfh.global/deg/EnergyCredential/v2.0/",
+        "ies": "https://india-energy-stack.github.io/ies-accelerator/schemas/ies#",
+        "OutageNotification": {
+            "@id": "ies:OutageNotification",
+            "@context": {
+                "@version": 1.1,
+                "@protected": true,
+                "transactionId": {
+                    "@id": "ies:transactionId",
+                    "@type": "xsd:string"
+                },
+                "discomCode": {
+                    "@id": "ies:discomCode",
+                    "@type": "xsd:string"
+                },
+                "fdrCode": {
+                    "@id": "ies:fdrCode",
+                    "@type": "xsd:string"
+                },
+                "fdrName": {
+                    "@id": "ies:fdrName",
+                    "@type": "xsd:string"
+                },
+                "mfmNmbr": {
+                    "@id": "ies:mfmNmbr",
+                    "@type": "xsd:string"
+                },
+                "mtrNmbr": {
+                    "@id": "ies:mtrNmbr",
+                    "@type": "xsd:string"
+                },
+                "sourceSystem": {
+                    "@id": "ies:sourceSystem",
+                    "@type": "xsd:string"
+                },
+                "sourceType": {
+                    "@id": "ies:sourceType",
+                    "@type": "xsd:string"
+                },
+                "outageType": {
+                    "@id": "ies:outageType",
+                    "@type": "xsd:string"
+                },
+                "outage_eventDateTime": {
+                    "@id": "ies:outage_eventDateTime",
+                    "@type": "xsd:string"
+                },
+                "outage_eventCode1": {
+                    "@id": "ies:outage_eventCode1",
+                    "@type": "xsd:string"
+                },
+                "restore_eventDateTime": {
+                    "@id": "ies:restore_eventDateTime",
+                    "@type": "xsd:string"
+                },
+                "restore_eventCode1": {
+                    "@id": "ies:restore_eventCode1",
+                    "@type": "xsd:string"
+                }
+            }
+        },
+        "PairedAlarmResponse": {
+            "@id": "ies:PairedAlarmResponse",
+            "@context": {
+                "@version": 1.1,
+                "@protected": true,
+                "transactionId": {
+                    "@id": "ies:transactionId",
+                    "@type": "xsd:string"
+                },
+                "outage_statusDateTime": {
+                    "@id": "ies:outage_statusDateTime",
+                    "@type": "xsd:string"
+                },
+                "outage_statusCode": {
+                    "@id": "ies:outage_statusCode",
+                    "@type": "xsd:string"
+                },
+                "outage_Message": {
+                    "@id": "ies:outage_Message",
+                    "@type": "xsd:string"
+                },
+                "outage_Detail": {
+                    "@id": "ies:outage_Detail",
+                    "@type": "xsd:string"
+                },
+                "restore_statusDateTime": {
+                    "@id": "ies:restore_statusDateTime",
+                    "@type": "xsd:string"
+                },
+                "restore_statusCode": {
+                    "@id": "ies:restore_statusCode",
+                    "@type": "xsd:string"
+                },
+                "restore_Message": {
+                    "@id": "ies:restore_Message",
+                    "@type": "xsd:string"
+                },
+                "restore_Detail": {
+                    "@id": "ies:restore_Detail",
+                    "@type": "xsd:string"
+                }
+            }
+        }
+    }
+}

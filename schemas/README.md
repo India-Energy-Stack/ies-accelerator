@@ -40,7 +40,7 @@ Structured, non-credential payload schemas.
 | [MeterData](MeterData/README.md) | Smart-meter telemetry (8 compact profiles: CUSTOMER, INTERVAL, DAILY, MONTHLY, BILL_DETAILS, INSTANTANEOUS, EVENT, ALARM) | [Smart Meter Data Exchange](../use-cases/smart-meter-data-exchange/README.md) · [Consumer Meter Digest](../use-cases/consumer-meter-digest/README.md) (payload) | **[v0.6](MeterData/v0.6/README.md)** |
 | [MeterDataRequest](MeterDataRequest/README.md) | Query / capabilities / authorisation shapes for meter-data requests | [Smart Meter Data Exchange](../use-cases/smart-meter-data-exchange/README.md) | **[v0.6](MeterDataRequest/v0.6/README.md)** |
 | [ArrFiling](ArrFiling/README.md) | Aggregate Revenue Requirement filings — DISCOM to SERC | [DISCOM Regulatory Filing](../draft/use-cases/discom-regulatory-filing/README.md) | **[v0.5](ArrFiling/v0.5/README.md)** |
-| [OutageNotification](OutageNotification/README.md) | Planned + unplanned outage notices — pull feed (outage map) and push alert (CAP). **WIP** | — no IES use-case guide yet | **[v0.1](OutageNotification/v0.1/README.md)** |
+| [OutageNotification](OutageNotification/README.md) | Planned + unplanned outage notices — pull feed (outage map) and push alert (CAP) (v0.1, **WIP**); completed feeder outages sent to NFMS (v0.2) | — no IES use-case guide yet | **[v0.1](OutageNotification/v0.1/README.md)** (public notice) · **[v0.2](OutageNotification/v0.2/README.md)** (NFMS paired alarm) |
 | `IES_Policy` *(upstream)* | Tariffs and policy-as-code | [Policy as Code](../draft/use-cases/tariff-intelligence/README.md) | in progress |
 
 ### External — DEG schemas IES uses
